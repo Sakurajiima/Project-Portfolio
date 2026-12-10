@@ -1,4 +1,4 @@
-baseURL = 'https://Sakurajiima.github.io/Project-Portfolio'
+baseURL = 'https://sakurajiima.github.io/Project-Portfolio/'
 locale = 'en-us'
 title = 'My New Hugo Project'
 theme = 'github-style'
