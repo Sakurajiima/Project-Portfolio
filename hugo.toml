@@ -2,3 +2,9 @@ baseURL = 'https://sakurajiima.github.io/Project-Portfolio/'
 locale = 'en-us'
 title = 'Sakurajiima'
 theme = 'github-style'
+
+[params]
+  author = "Sakurajiima"
+  description = "Hackermens."
+  github = "Sakurajiima"
+  location = "UK"
